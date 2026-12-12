@@ -1,8 +1,4 @@
 
-/* =================================
-   CONFIGURAÇÕES GERAIS
-================================= */
-
 * {
     box-sizing: border-box;
 }
@@ -11,25 +7,21 @@ body {
     margin: 0;
     min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
-    color: #f4f4f5;
+    color: #f7f2ff;
 
     background:
         radial-gradient(
             circle at top left,
-            #202027,
+            #492c65,
             transparent 45%
         ),
         radial-gradient(
             circle at bottom right,
-            #191920,
+            #352044,
             transparent 40%
         ),
-        #0c0c0f;
+        #100d18;
 }
-
-/* =================================
-   CONTEÚDO PRINCIPAL
-================================= */
 
 .container {
     width: 100%;
@@ -43,10 +35,6 @@ body {
     align-items: center;
 }
 
-/* =================================
-   FOTO E PERFIL
-================================= */
-
 .perfil {
     width: 100%;
     text-align: center;
@@ -55,14 +43,11 @@ body {
 .foto-perfil {
     width: 110px;
     height: 110px;
-
     border-radius: 50%;
-    border: 2px solid #a1a1aa;
-
+    border: 2px solid #c9a0ff;
     object-fit: cover;
-    background-color: #18181b;
-
-    box-shadow: 0 0 22px rgba(255, 255, 255, 0.08);
+    background-color: #241831;
+    box-shadow: 0 0 22px rgba(201, 160, 255, 0.18);
 }
 
 .perfil h1 {
@@ -73,22 +58,16 @@ body {
 
 .perfil p {
     margin: 0;
-    color: #a1a1aa;
+    color: #d4c8e2;
     line-height: 1.6;
 }
-
-/* =================================
-   BOTÕES DA PÁGINA INICIAL
-================================= */
 
 .botoes {
     width: 100%;
     max-width: 480px;
-
     display: flex;
     flex-direction: column;
     gap: 12px;
-
     margin-top: 32px;
 }
 
@@ -96,38 +75,27 @@ body {
     display: block;
     width: 100%;
     padding: 14px 18px;
-
-    border: 1px solid #38383f;
+    border: 1px solid #70558c;
     border-radius: 8px;
-
-    color: #f4f4f5;
-    background-color: rgba(255, 255, 255, 0.04);
-
+    color: #f7f2ff;
+    background-color: rgba(201, 160, 255, 0.08);
     text-align: center;
     text-decoration: none;
     font-size: 16px;
-
-    transition: background-color 0.2s,
-                border-color 0.2s,
-                transform 0.2s;
+    transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
 }
 
 .botao:hover {
-    background-color: #24242c;
-    border-color: #a1a1aa;
+    background-color: #49315f;
+    border-color: #c9a0ff;
     transform: translateY(-2px);
 }
-
-/* =================================
-   ÍCONES DO GITHUB E LINKEDIN
-================================= */
 
 .redes {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 28px;
-
     margin-top: 34px;
 }
 
@@ -135,8 +103,7 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
-    color: #b4b4be;
+    color: #d9bcff;
     text-decoration: none;
 }
 
@@ -144,21 +111,14 @@ body {
     display: block;
     width: 23px;
     height: 23px;
-
-    color: #b4b4be;
-
-    transition: transform 0.2s,
-                color 0.2s;
+    color: #d9bcff;
+    transition: transform 0.2s, color 0.2s;
 }
 
 .redes a:hover .icone-social {
     color: #ffffff;
     transform: scale(1.15);
 }
-
-/* =================================
-   PÁGINAS INTERNAS
-================================= */
 
 .pagina-interna {
     padding-top: 38px;
@@ -167,24 +127,21 @@ body {
 .conteudo {
     width: 100%;
     max-width: 720px;
-
     margin-top: 32px;
     padding: 26px;
-
-    border: 1px solid #34343d;
+    border: 1px solid #70558c;
     border-radius: 12px;
-
-    background-color: rgba(24, 24, 30, 0.95);
+    background-color: rgba(35, 25, 49, 0.9);
 }
 
 .conteudo h2 {
     margin-top: 0;
-    color: #d4d4d8;
+    color: #d9bcff;
     text-align: center;
 }
 
 .conteudo p {
-    color: #b4b4be;
+    color: #d4c8e2;
     line-height: 1.8;
 }
 
@@ -192,37 +149,27 @@ body {
     text-align: center;
 }
 
-/* =================================
-   CARTÕES DOS PROJETOS
-================================= */
-
 .projetos {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
-
     margin-top: 25px;
 }
 
 .card-projeto {
     overflow: hidden;
-
-    border: 1px solid #34343d;
+    border: 1px solid #70558c;
     border-radius: 10px;
-
-    background-color: #141418;
+    background-color: #191322;
 }
 
 .imagem-projeto {
     min-height: 130px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
-    color: #e4e4e7;
-    background: linear-gradient(135deg, #292930, #484852);
-
+    color: #eadbff;
+    background: linear-gradient(135deg, #342047, #76519a);
     font-size: 40px;
     font-weight: bold;
 }
@@ -233,7 +180,7 @@ body {
 
 .texto-projeto h3 {
     margin-top: 0;
-    color: #f4f4f5;
+    color: #f7f2ff;
 }
 
 .texto-projeto p {
@@ -250,10 +197,6 @@ body {
     max-width: 480px;
     margin-top: 22px;
 }
-
-/* =================================
-   ADAPTAÇÃO PARA CELULARES
-================================= */
 
 @media (max-width: 600px) {
     .container {
@@ -277,7 +220,7 @@ body {
     }
 }
 
-/* ===== VISUAL DA PÁGINA DE PROJETOS ===== */
+/* VISUAL DA PÁGINA DE PROJETOS */
 
 .pagina-interna {
     width: min(1100px, 92%);
@@ -297,7 +240,7 @@ body {
 
 .pagina-interna .perfil p {
     margin-top: 0;
-    color: #a1a1aa;
+    color: #d2c3e5;
 }
 
 .pagina-interna .conteudo {
@@ -305,8 +248,8 @@ body {
     max-width: 1000px;
     margin: 0 auto;
     padding: 36px;
-    background: rgba(24, 24, 30, 0.92);
-    border: 1px solid #34343d;
+    background: rgba(35, 25, 47, 0.78);
+    border: 1px solid rgba(190, 145, 230, 0.24);
     border-radius: 20px;
 }
 
@@ -314,13 +257,13 @@ body {
     margin: 0 0 12px;
     text-align: left;
     font-size: 30px;
-    color: #e4e4e7;
+    color: #dfc2ff;
 }
 
 .pagina-interna .introducao {
     max-width: 650px;
     margin: 0 0 30px;
-    color: #a1a1aa;
+    color: #cfc3dc;
     line-height: 1.8;
     text-align: left;
 }
@@ -337,15 +280,15 @@ body {
     flex-direction: column;
     min-width: 0;
     overflow: hidden;
-    background: #141418;
-    border: 1px solid #34343d;
+    background: #17111f;
+    border: 1px solid #493456;
     border-radius: 16px;
     transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
 .pagina-interna .card-projeto:hover {
     transform: translateY(-5px);
-    border-color: #85858f;
+    border-color: #b78cda;
 }
 
 .pagina-interna .imagem-projeto {
@@ -353,8 +296,8 @@ body {
     align-items: center;
     justify-content: center;
     min-height: 165px;
-    background: linear-gradient(135deg, #24242c, #454550);
-    color: #f4f4f5;
+    background: linear-gradient(135deg, #392448, #674582);
+    color: #f0ddff;
     font-size: 46px;
     font-weight: bold;
 }
@@ -369,13 +312,13 @@ body {
 
 .pagina-interna .texto-projeto h3 {
     margin: 0 0 14px;
-    color: #f4f4f5;
+    color: #f6efff;
     font-size: 21px;
 }
 
 .pagina-interna .texto-projeto p {
     margin: 0 0 24px;
-    color: #b4b4be;
+    color: #cfc5d8;
     line-height: 1.8;
 }
 
@@ -386,15 +329,15 @@ body {
     padding: 13px 18px;
     text-align: center;
     text-decoration: none;
-    color: #f4f4f5;
-    background: #292930;
-    border: 1px solid #454550;
+    color: #ffffff;
+    background: #674582;
+    border: 1px solid #8662a3;
     border-radius: 9px;
     transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .pagina-interna .botao-menor:hover {
-    background: #3a3a45;
+    background: #8057a1;
     transform: translateY(-2px);
 }
 
@@ -405,8 +348,6 @@ body {
     margin: 24px auto 0;
     text-align: center;
 }
-
-/* AJUSTE PARA CELULARES */
 
 @media (max-width: 700px) {
     .pagina-interna {
@@ -439,4 +380,3 @@ body {
         width: 100%;
     }
 }
-
