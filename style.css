@@ -1,4 +1,8 @@
 
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
 * {
     box-sizing: border-box;
 }
@@ -23,6 +27,10 @@ body {
         #100d18;
 }
 
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
 .container {
     width: 100%;
     max-width: 940px;
@@ -35,6 +43,10 @@ body {
     align-items: center;
 }
 
+/* =================================
+   FOTO E PERFIL
+================================= */
+
 .perfil {
     width: 100%;
     text-align: center;
@@ -43,10 +55,13 @@ body {
 .foto-perfil {
     width: 110px;
     height: 110px;
+
     border-radius: 50%;
     border: 2px solid #c9a0ff;
+
     object-fit: cover;
     background-color: #241831;
+
     box-shadow: 0 0 22px rgba(201, 160, 255, 0.18);
 }
 
@@ -62,12 +77,18 @@ body {
     line-height: 1.6;
 }
 
+/* =================================
+   BOTÕES DA PÁGINA INICIAL
+================================= */
+
 .botoes {
     width: 100%;
     max-width: 480px;
+
     display: flex;
     flex-direction: column;
     gap: 12px;
+
     margin-top: 32px;
 }
 
@@ -75,14 +96,20 @@ body {
     display: block;
     width: 100%;
     padding: 14px 18px;
+
     border: 1px solid #70558c;
     border-radius: 8px;
+
     color: #f7f2ff;
     background-color: rgba(201, 160, 255, 0.08);
+
     text-align: center;
     text-decoration: none;
     font-size: 16px;
-    transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+
+    transition: background-color 0.2s,
+                border-color 0.2s,
+                transform 0.2s;
 }
 
 .botao:hover {
@@ -91,11 +118,16 @@ body {
     transform: translateY(-2px);
 }
 
+/* =================================
+   ÍCONES DO GITHUB E LINKEDIN
+================================= */
+
 .redes {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 28px;
+
     margin-top: 34px;
 }
 
@@ -103,6 +135,7 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     color: #d9bcff;
     text-decoration: none;
 }
@@ -111,14 +144,21 @@ body {
     display: block;
     width: 23px;
     height: 23px;
+
     color: #d9bcff;
-    transition: transform 0.2s, color 0.2s;
+
+    transition: transform 0.2s,
+                color 0.2s;
 }
 
 .redes a:hover .icone-social {
     color: #ffffff;
     transform: scale(1.15);
 }
+
+/* =================================
+   PÁGINAS INTERNAS
+================================= */
 
 .pagina-interna {
     padding-top: 38px;
@@ -127,10 +167,13 @@ body {
 .conteudo {
     width: 100%;
     max-width: 720px;
+
     margin-top: 32px;
     padding: 26px;
+
     border: 1px solid #70558c;
     border-radius: 12px;
+
     background-color: rgba(35, 25, 49, 0.9);
 }
 
@@ -149,27 +192,37 @@ body {
     text-align: center;
 }
 
+/* =================================
+   CARTÕES DOS PROJETOS
+================================= */
+
 .projetos {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
+
     margin-top: 25px;
 }
 
 .card-projeto {
     overflow: hidden;
+
     border: 1px solid #70558c;
     border-radius: 10px;
+
     background-color: #191322;
 }
 
 .imagem-projeto {
     min-height: 130px;
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     color: #eadbff;
     background: linear-gradient(135deg, #342047, #76519a);
+
     font-size: 40px;
     font-weight: bold;
 }
@@ -198,6 +251,10 @@ body {
     margin-top: 22px;
 }
 
+/* =================================
+   ADAPTAÇÃO PARA CELULARES
+================================= */
+
 @media (max-width: 600px) {
     .container {
         padding: 40px 16px;
@@ -220,7 +277,7 @@ body {
     }
 }
 
-/* VISUAL DA PÁGINA DE PROJETOS */
+/* ===== NOVO VISUAL DA PÁGINA DE PROJETOS ===== */
 
 .pagina-interna {
     width: min(1100px, 92%);
@@ -329,7 +386,7 @@ body {
     padding: 13px 18px;
     text-align: center;
     text-decoration: none;
-    color: #ffffff;
+    color: #fff;
     background: #674582;
     border: 1px solid #8662a3;
     border-radius: 9px;
@@ -349,6 +406,7 @@ body {
     text-align: center;
 }
 
+/* Ajuste para celulares */
 @media (max-width: 700px) {
     .pagina-interna {
         width: 94%;
