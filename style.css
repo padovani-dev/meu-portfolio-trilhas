@@ -1,14 +1,19 @@
 
-/* =================================
+/* =====================================
    CONFIGURAÇÕES GERAIS
-================================= */
+===================================== */
 
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    margin: 0;
     min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
     color: #f7f2ff;
@@ -27,9 +32,9 @@ body {
         #100d18;
 }
 
-/* =================================
-   CONTEÚDO PRINCIPAL
-================================= */
+/* =====================================
+   CONTAINER PRINCIPAL
+===================================== */
 
 .container {
     width: 100%;
@@ -43,9 +48,9 @@ body {
     align-items: center;
 }
 
-/* =================================
-   FOTO E PERFIL
-================================= */
+/* =====================================
+   PERFIL
+===================================== */
 
 .perfil {
     width: 100%;
@@ -77,9 +82,9 @@ body {
     line-height: 1.6;
 }
 
-/* =================================
-   BOTÕES DA PÁGINA INICIAL
-================================= */
+/* =====================================
+   BOTÕES
+===================================== */
 
 .botoes {
     width: 100%;
@@ -107,9 +112,10 @@ body {
     text-decoration: none;
     font-size: 16px;
 
-    transition: background-color 0.2s,
-                border-color 0.2s,
-                transform 0.2s;
+    transition:
+        background-color 0.2s,
+        border-color 0.2s,
+        transform 0.2s;
 }
 
 .botao:hover {
@@ -118,9 +124,9 @@ body {
     transform: translateY(-2px);
 }
 
-/* =================================
-   ÍCONES DO GITHUB E LINKEDIN
-================================= */
+/* =====================================
+   REDES SOCIAIS
+===================================== */
 
 .redes {
     display: flex;
@@ -147,8 +153,9 @@ body {
 
     color: #d9bcff;
 
-    transition: transform 0.2s,
-                color 0.2s;
+    transition:
+        transform 0.2s,
+        color 0.2s;
 }
 
 .redes a:hover .icone-social {
@@ -156,128 +163,16 @@ body {
     transform: scale(1.15);
 }
 
-/* =================================
+.rodape-texto {
+    margin-top: 28px;
+    color: #a99bb9;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* =====================================
    PÁGINAS INTERNAS
-================================= */
-
-.pagina-interna {
-    padding-top: 38px;
-}
-
-.conteudo {
-    width: 100%;
-    max-width: 720px;
-
-    margin-top: 32px;
-    padding: 26px;
-
-    border: 1px solid #70558c;
-    border-radius: 12px;
-
-    background-color: rgba(35, 25, 49, 0.9);
-}
-
-.conteudo h2 {
-    margin-top: 0;
-    color: #d9bcff;
-    text-align: center;
-}
-
-.conteudo p {
-    color: #d4c8e2;
-    line-height: 1.8;
-}
-
-.introducao {
-    text-align: center;
-}
-
-/* =================================
-   CARTÕES DOS PROJETOS
-================================= */
-
-.projetos {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
-
-    margin-top: 25px;
-}
-
-.card-projeto {
-    overflow: hidden;
-
-    border: 1px solid #70558c;
-    border-radius: 10px;
-
-    background-color: #191322;
-}
-
-.imagem-projeto {
-    min-height: 130px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    color: #eadbff;
-    background: linear-gradient(135deg, #342047, #76519a);
-
-    font-size: 40px;
-    font-weight: bold;
-}
-
-.texto-projeto {
-    padding: 16px;
-}
-
-.texto-projeto h3 {
-    margin-top: 0;
-    color: #f7f2ff;
-}
-
-.texto-projeto p {
-    font-size: 14px;
-}
-
-.botao-menor {
-    margin-top: 15px;
-    padding: 10px;
-}
-
-.voltar {
-    width: 100%;
-    max-width: 480px;
-    margin-top: 22px;
-}
-
-/* =================================
-   ADAPTAÇÃO PARA CELULARES
-================================= */
-
-@media (max-width: 600px) {
-    .container {
-        padding: 40px 16px;
-    }
-
-    .perfil h1 {
-        font-size: 22px;
-    }
-
-    .projetos {
-        grid-template-columns: 1fr;
-    }
-
-    .conteudo {
-        padding: 20px;
-    }
-
-    .perfil p {
-        font-size: 14px;
-    }
-}
-
-/* ===== NOVO VISUAL DA PÁGINA DE PROJETOS ===== */
+===================================== */
 
 .pagina-interna {
     width: min(1100px, 92%);
@@ -296,109 +191,142 @@ body {
 }
 
 .pagina-interna .perfil p {
-    margin-top: 0;
     color: #d2c3e5;
 }
 
-.pagina-interna .conteudo {
+/* =====================================
+   CONTEÚDO
+===================================== */
+
+.conteudo {
     width: 100%;
     max-width: 1000px;
     margin: 0 auto;
     padding: 36px;
+
     background: rgba(35, 25, 47, 0.78);
     border: 1px solid rgba(190, 145, 230, 0.24);
     border-radius: 20px;
 }
 
-.pagina-interna .conteudo > h2 {
-    margin: 0 0 12px;
-    text-align: left;
-    font-size: 30px;
+.conteudo h2 {
+    margin: 0 0 18px;
     color: #dfc2ff;
+    font-size: 30px;
 }
 
-.pagina-interna .introducao {
-    max-width: 650px;
-    margin: 0 0 30px;
+.conteudo p {
+    margin-bottom: 18px;
+    color: #d4c8e2;
+    line-height: 1.8;
+}
+
+.introducao {
+    max-width: 700px;
+    margin-bottom: 30px;
     color: #cfc3dc;
     line-height: 1.8;
-    text-align: left;
 }
 
-.pagina-interna .projetos {
+/* =====================================
+   PROJETOS
+===================================== */
+
+.projetos {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
     align-items: stretch;
 }
 
-.pagina-interna .card-projeto {
+.card-projeto {
     display: flex;
     flex-direction: column;
     min-width: 0;
     overflow: hidden;
+
     background: #17111f;
     border: 1px solid #493456;
     border-radius: 16px;
-    transition: transform 0.25s ease, border-color 0.25s ease;
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease;
 }
 
-.pagina-interna .card-projeto:hover {
+.card-projeto:hover {
     transform: translateY(-5px);
     border-color: #b78cda;
 }
 
-.pagina-interna .imagem-projeto {
+.imagem-projeto {
     display: flex;
     align-items: center;
     justify-content: center;
+
     min-height: 165px;
-    background: linear-gradient(135deg, #392448, #674582);
+
+    background: linear-gradient(
+        135deg,
+        #392448,
+        #674582
+    );
+
     color: #f0ddff;
     font-size: 46px;
     font-weight: bold;
 }
 
-.pagina-interna .texto-projeto {
+.texto-projeto {
     display: flex;
     flex-direction: column;
     flex: 1;
-    align-items: stretch;
+
     padding: 24px;
 }
 
-.pagina-interna .texto-projeto h3 {
-    margin: 0 0 14px;
+.texto-projeto h3 {
+    margin-bottom: 14px;
     color: #f6efff;
     font-size: 21px;
 }
 
-.pagina-interna .texto-projeto p {
-    margin: 0 0 24px;
+.texto-projeto p {
+    margin-bottom: 24px;
     color: #cfc5d8;
     line-height: 1.8;
+    font-size: 14px;
 }
 
-.pagina-interna .botao-menor {
+.botao-menor {
     display: block;
     width: 100%;
     margin-top: auto;
     padding: 13px 18px;
+
     text-align: center;
     text-decoration: none;
-    color: #fff;
+
+    color: #ffffff;
     background: #674582;
     border: 1px solid #8662a3;
     border-radius: 9px;
-    transition: background 0.2s ease, transform 0.2s ease;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
 }
 
-.pagina-interna .botao-menor:hover {
+.botao-menor:hover {
     background: #8057a1;
     transform: translateY(-2px);
 }
 
-.pagina-interna .voltar {
+/* =====================================
+   BOTÃO VOLTAR
+===================================== */
+
+.voltar {
     display: block;
     width: fit-content;
     min-width: 220px;
@@ -406,35 +334,52 @@ body {
     text-align: center;
 }
 
-/* Ajuste para celulares */
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
 @media (max-width: 700px) {
+
+    .container {
+        padding: 40px 16px;
+    }
+
+    .perfil h1 {
+        font-size: 22px;
+    }
+
+    .perfil p {
+        font-size: 14px;
+    }
+
     .pagina-interna {
         width: 94%;
         padding-top: 24px;
     }
 
-    .pagina-interna .conteudo {
+    .conteudo {
         padding: 22px 16px;
     }
 
-    .pagina-interna .conteudo > h2 {
+    .conteudo h2 {
         font-size: 26px;
     }
 
-    .pagina-interna .projetos {
+    .projetos {
         grid-template-columns: 1fr;
         gap: 18px;
     }
 
-    .pagina-interna .imagem-projeto {
+    .imagem-projeto {
         min-height: 130px;
     }
 
-    .pagina-interna .texto-projeto {
+    .texto-projeto {
         padding: 20px;
     }
 
-    .pagina-interna .voltar {
+    .voltar {
         width: 100%;
     }
+
 }
